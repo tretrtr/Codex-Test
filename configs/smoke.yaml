@@ -1,0 +1,20 @@
+# Check the installation and file pipeline only, not model quality.
+seed: 2026
+device: cpu
+cpu_threads: 1
+run_dir: runs/smoke
+sim:
+  agents: 20
+  history: 8
+  horizon: 12
+  request_delays: [0, 4, 12]
+  jam_threshold: 5
+data:
+  train: 24
+  val: 8
+  test: 8
+training:
+  hidden: 16
+  epochs: 2
+  batch_size: 8
+  lr: 0.003

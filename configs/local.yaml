@@ -1,0 +1,20 @@
+# Times in seconds. 0 = request now, 4 = request after 4 s, 12 = wait.
+seed: 2026
+device: cpu
+cpu_threads: 2
+run_dir: runs/local
+sim:
+  agents: 20
+  history: 8
+  horizon: 12
+  request_delays: [0, 4, 12]
+  jam_threshold: 5
+data:
+  train: 768
+  val: 128
+  test: 192
+training:
+  hidden: 48
+  epochs: 30
+  batch_size: 64
+  lr: 0.003

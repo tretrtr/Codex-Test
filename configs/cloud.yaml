@@ -1,0 +1,20 @@
+# Headless, single GPU. Override run_dir with --out /path/to/persistent-storage.
+seed: 2026
+device: cuda
+cpu_threads: 4
+run_dir: runs/cloud
+sim:
+  agents: 20
+  history: 8
+  horizon: 12
+  request_delays: [0, 2, 4, 6, 8, 12]
+  jam_threshold: 5
+data:
+  train: 8192
+  val: 1024
+  test: 1024
+training:
+  hidden: 96
+  epochs: 60
+  batch_size: 256
+  lr: 0.002
